@@ -6,7 +6,10 @@ However, I have included some mods from the TIP, mainly a few weapon skins that 
 Probably not. You're welcome to try.
 
 # Could you add [mod name here]?
-Maybe, I'm always taking suggestions.
+Maybe, I'm always taking suggestions. I wont be adding ""realistic"" mods or the like that just slap a 4K wood texture over the fireaxe and call it Hi-Definition.
+
+# This causes my FPS to drop!
+This is intended for modern-ish computers. I have a relatively high end machine, so I cannot promise your performance.
 
 # My mod is here, and I do not want it here.
 Feel free to contact me about it, or create an issue to request removal.
