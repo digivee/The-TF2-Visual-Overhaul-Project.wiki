@@ -1,0 +1,37 @@
+Credits for mods featured in this pack. Almost all of these mods were released under Creative Commons Attribution-NonCommercial-NoDerivs 4.0 Unported License on gamebanana. However, I am not infallible and could have missed a few special cases.
+If you do not want your mod in this pack, please double check what CC license you release your stuff under, and please contact me directly to remove/replace your content.
+---
+TF2C style setup music - Digivee
+HD Payload - NassimO
+HD Truck  - NassimO
+HD Train - NassimO
+TF2C Sniper Rifle Bolt Sounds - ScrapMetal101
+TF2C Medigun Handle Movement - ScrapMetal101
+Higher Quality Vote Sounds - ScrapMetal101
+Mat_Picmip -10 Texture Fix Pack - Deprecated, Ficool2
+2K Upscaled Mercenaries Bodies - Swoozle
+Fixed Invulnerability Textures - Swoozle
+Refined 2K Upscaled Faces - SuperMario20
+Giblet Overhaul 2021 - Allen Scott
+Left Side Shell Ejection Collection - Allen Scott
+Reflective Water - LOL_DUDE
+Open Fortress Class Icons - Mining Man Miner
+Denoised and 2k Upscaled Zombies - SuperMario20
+Liberty Launcher Redux - Skeleton Hotel
+SFM Like Phong & Normal Maps - Skeleton Hotel
+Burning Materials Redux - Skeleton Hotel
+Upscaled SFM intel - Digivee
+Upscaled TF2C ammo and health pickups - Digivee
+Pistol Enhancement Pack - newguy111
+Revolver Improvement Pack - newguy111
+Realistic Bolt Overhaul - newguy111
+Illustrative Rendering Spytech Chair - gimmethatmarajuana
+Sfm Weapons Pack - newguy111
+TIP Loose Cannon - Atomic TEM, Frying Dutchman, Glitch C*nt
+Texture Streaming Be-Gone - newguy111
+Hi-fi Music - Aarmastah
+postal pummeler 2.0 - DonutBear
+CPv2001 Animated Capture Point - Alistor, MrStriker
+Animated Computer Reels - HypnOS 1999
+Animated Computers - Mr Funreal
+Consistent and Missing Kill Icons - Dement, -Dark-, Hootaro_Hoestar
