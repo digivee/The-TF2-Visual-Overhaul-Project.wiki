@@ -59,8 +59,6 @@ Sfm Weapons Pack - newguy111
 
 TIP Loose Cannon - Atomic TEM, Frying Dutchman, Glitch C*nt
 
-Texture Streaming Be-Gone - newguy111
-
 Hi-fi Music - Aarmastah
 
 postal pummeler 2.0 - DonutBear
