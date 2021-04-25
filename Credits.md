@@ -23,25 +23,25 @@ TF2C style setup music - Digivee
 
 [2K Upscaled Mercenaries Bodies - Swoozle](https://gamebanana.com/skins/177633)
 
-Fixed Invulnerability Textures - Swoozle
+[Fixed Invulnerability Textures - Swoozle](https://gamebanana.com/skins/178113)
 
-Refined 2K Upscaled Faces - SuperMario20
+[Refined 2K Upscaled Faces - SuperMario20](https://gamebanana.com/skins/175937)
 
-Giblet Overhaul 2021 - Allen Scott
+[Giblet Overhaul 2021 - Allen Scott](https://gamebanana.com/skins/179163)
 
-Left Side Shell Ejection Collection - Allen Scott
+[Left Side Shell Ejection Collection - Allen Scott](https://gamebanana.com/skins/187971)
 
-Reflective Water - LOL_DUDE
+[Reflective Water - LOL_DUDE](https://gamebanana.com/mods/7560)
 
-Open Fortress Class Icons - Mining Man Miner
+[Open Fortress Class Icons - Mining Man Miner](https://gamebanana.com/mods/25961)
 
-Denoised and 2k Upscaled Zombies - SuperMario20
+[Denoised and 2k Upscaled Zombies - SuperMario20](https://gamebanana.com/skins/177952)
 
-Liberty Launcher Redux - Skeleton Hotel
+[Liberty Launcher Redux - Skeleton Hotel](https://gamebanana.com/skins/179481)
 
-SFM Like Phong & Normal Maps - Skeleton Hotel
+[SFM Like Phong & Normal Maps - Skeleton Hotel](https://gamebanana.com/skins/177327)
 
-Burning Materials Redux - Skeleton Hotel
+[Burning Materials Redux - Skeleton Hotel](https://gamebanana.com/mods/11895)
 
 Upscaled SFM intel - Digivee
 
