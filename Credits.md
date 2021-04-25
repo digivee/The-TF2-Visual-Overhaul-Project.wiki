@@ -7,11 +7,11 @@ If you do not want your mod in this pack, please double check what CC license yo
 
 TF2C style setup music - Digivee
 
-HD Payload - NassimO
+[HD Payload - NassimO](https://gamebanana.com/skins/105972)
 
-HD Truck  - NassimO
+[HD Truck  - NassimO](https://gamebanana.com/skins/100713)
 
-HD Train - NassimO
+[HD Train - NassimO](https://gamebanana.com/skins/101123)
 
 TF2C Sniper Rifle Bolt Sounds - ScrapMetal101
 
