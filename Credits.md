@@ -1,7 +1,7 @@
 Credits for mods featured in this pack. Almost all of these mods were released under Creative Commons Attribution-NonCommercial-NoDerivs 4.0 Unported License on gamebanana. 
 
 However, I am not infallible and could have missed a few special cases.
-If you do not want your mod in this pack, please double check what CC license you release your stuff under, and please contact me directly to remove/replace your content.
+If you do not want your mod in this pack, please double check what CC license you release your stuff under, and please contact me directly, or create an issue to remove/replace your content.
 
 ---
 
