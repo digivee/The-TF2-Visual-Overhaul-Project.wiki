@@ -13,15 +13,15 @@ TF2C style setup music - Digivee
 
 [HD Train - NassimO](https://gamebanana.com/skins/101123)
 
-TF2C Sniper Rifle Bolt Sounds - ScrapMetal101
+[TF2C Sniper Rifle Bolt Sounds - ScrapMetal101](https://gamebanana.com/sounds/50082)
 
-TF2C Medigun Handle Movement - ScrapMetal101
+[TF2C Medigun Handle Movement - ScrapMetal101](https://gamebanana.com/sounds/50051)
 
-Higher Quality Vote Sounds - ScrapMetal101
+[Higher Quality Vote Sounds - ScrapMetal101](https://gamebanana.com/sounds/48141)
 
-Mat_Picmip -10 Texture Fix Pack - Deprecated, Ficool2
+[Mat_Picmip -10 Texture Fix Pack - Deprecated, Ficool2](https://gamebanana.com/skins/194876)
 
-2K Upscaled Mercenaries Bodies - Swoozle
+[2K Upscaled Mercenaries Bodies - Swoozle](https://gamebanana.com/skins/177633)
 
 Fixed Invulnerability Textures - Swoozle
 
