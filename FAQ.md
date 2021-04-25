@@ -11,5 +11,8 @@ Maybe, I'm always taking suggestions. I wont be adding ""realistic"" mods or the
 # This causes my FPS to drop!
 This is intended for modern-ish computers. I have a relatively high end machine, so I cannot promise your performance.
 
+# Who made (insert mod here)?
+Please check the included credits.txt, or [check the credits page on the wiki.](https://github.com/digivee/The-TF2-Visual-Overhaul-Project/wiki/Credits)
+
 # My mod is here, and I do not want it here.
 Feel free to contact me about it, or create an issue to request removal.
