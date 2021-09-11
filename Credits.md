@@ -70,3 +70,19 @@ Animated Computer Reels - HypnOS 1999
 Animated Computers - Mr Funreal
 
 Consistent and Missing Kill Icons - Dement, -Dark-, Hootaro_Hoestar
+
+Demoman's Weaponry Improvement Pack - newguy111
+
+SFM Viewmodels (sans pyro due to hothand clipping) - Ghost Cage, N-Cognito, Game Zombie, Wingserver
+
+Enhanced Dragon's Fury - N-Cognito
+
+Hi-Res Degreaser Fix - N-Cognito, joungster
+
+TIP Sandvich - Atomic TEM
+
+Enhanced Jarate and Mad Milk - Blaco
+
+HD Shell Pack - Jasper
+
+Sloofy's Overhauled UI Portraits (SOUP) - Sloofy, Alaxe, Albin1997536, Game Zombie, maxxysfm, NeoDement, Pte Jack, R234 SediSocks
