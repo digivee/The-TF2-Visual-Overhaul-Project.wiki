@@ -11,6 +11,9 @@ Maybe, I'm always taking suggestions. I wont be adding ""realistic"" mods or the
 # This causes my FPS to drop!
 This is intended for modern-ish computers. I have a relatively high end machine, so I cannot promise your performance.
 
+# This breaks my custom animations!
+A lot of the weapons have been re-animated to include things like bolt animations and pistol slides. Nothing can really be done about this aside from deleting any mods that conflict, or just dont use custom animations.
+
 # Who made (insert mod here)?
 Please check the included credits.txt, or [check the credits page on the wiki.](https://github.com/digivee/The-TF2-Visual-Overhaul-Project/wiki/Credits)
 
